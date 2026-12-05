@@ -19,6 +19,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -60,7 +61,10 @@ body {
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
+  z-index: 1000 !important;
   background: var(--bg);
+  isolation: isolate;
+  box-shadow: 0 1px 0 var(--border);
 }
 
 .site-name {
@@ -138,6 +142,7 @@ main {
 section {
   padding: 2.5rem 0;
   border-bottom: 1px solid var(--border);
+  scroll-margin-top: 5rem;
 }
 
 section:last-of-type {
@@ -148,6 +153,19 @@ h1 {
   font-size: 2rem;
   line-height: 1.2;
   margin: 0 0 0.75rem;
+}
+
+.intro-name {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.intro-tagline {
+  color: var(--muted);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
 }
 
 h2 {
@@ -306,10 +324,16 @@ footer {
 
   .site-nav.open {
     display: block;
+    max-height: calc(100vh - 5rem);
+    overflow-y: auto;
   }
 
   .site-nav ul {
     flex-direction: column;
+  }
+
+  .site-nav ul a {
+    padding-block: 0.75rem;
   }
 
   .lang-switch {
@@ -326,6 +350,14 @@ footer {
 
   h1 {
     font-size: 1.625rem;
+  }
+
+  .intro-name {
+    font-size: 2.25rem;
+  }
+
+  .intro-tagline {
+    font-size: 1rem;
   }
 
   h2 {

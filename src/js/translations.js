@@ -17,8 +17,9 @@ window.SITE_TRANSLATIONS = {
       privacy: "Құпиялық"
     },
     intro: {
-      title: "Сәлеметсіз бе!",
-      text: "Мен — Нияз Мамедов, KBTU-дің 3-курс студентіміз, мамандығы: Ақпараттық желілер."
+      name: "Нияз Мамедов",
+      tagline: "KBTU студенті. Желілер, компьютер архитектурасы, бағдарламалау.",
+      text: "Мен «Ақпараттық желілер» мамандығы бойынша 3-курста оқимын. Компьютерлердің қалай құрылғаны және бір-бірімен қалай байланысатыны маған қызық. Қазір IT саласында өз бағытымды іздеп, дамуымды жалғастырып жүрмін."
     },
     education: {
       title: "Білім",
@@ -87,8 +88,9 @@ window.SITE_TRANSLATIONS = {
       privacy: "Приватность"
     },
     intro: {
-      title: "Здравствуйте!",
-      text: "Я — Нияз Мамедов, студент 3 курса KBTU, специальность: Информационные сети."
+      name: "Нияз Мамедов",
+      tagline: "Студент KBTU. Сети, компьютерная архитектура, программирование.",
+      text: "Я учусь на 3 курсе по специальности «Информационные сети». Мне интересно, как устроены компьютеры и как они общаются между собой. Сейчас ищу своё направление в IT и продолжаю развиваться."
     },
     education: {
       title: "Образование",
@@ -157,8 +159,9 @@ window.SITE_TRANSLATIONS = {
       privacy: "Privacy"
     },
     intro: {
-      title: "Hello!",
-      text: "I am Niyaz Mamedov, a 3rd-year student at KBTU, majoring in Information Networks."
+      name: "Niyaz Mamedov",
+      tagline: "KBTU student. Networks, computer architecture, programming.",
+      text: "I am a third-year student majoring in Information Networks. I am curious about how computers are built and how they communicate with each other. Right now I am finding my direction in IT and continuing to grow."
     },
     education: {
       title: "Education",
