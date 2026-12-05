@@ -1,0 +1,101 @@
+/* Language switching: reads/writes localStorage but works without it. */
+(function () {
+  var STORAGE_KEY = "site-lang";
+  var SUPPORTED = ["kk", "ru", "en"];
+
+  function getSavedLang() {
+    try {
+      var saved = window.localStorage.getItem(STORAGE_KEY);
+      return SUPPORTED.indexOf(saved) !== -1 ? saved : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveLang(lang) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, lang);
+    } catch (e) {
+      /* localStorage unavailable: language still applies for this visit */
+    }
+  }
+
+  function get(lang, path) {
+    var value = lang;
+    for (var i = 0; i < path.length; i++) {
+      if (value == null) return null;
+      value = value[path[i]];
+    }
+    return typeof value === "string" ? value : null;
+  }
+
+  function applyTexts(lang) {
+    var dict = window.SITE_TRANSLATIONS[lang];
+    if (!dict) return;
+
+    document.documentElement.setAttribute("lang", lang);
+
+    var title = document.querySelector("title");
+    if (title) title.textContent = dict.pageTitle;
+
+    var description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute("content", dict.metaDescription);
+
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      var path = nodes[i].getAttribute("data-i18n").split(".");
+      var text = get(dict, path);
+      if (text !== null) nodes[i].textContent = text;
+    }
+
+    var contentNodes = document.querySelectorAll("[data-i18n-content]");
+    for (var j = 0; j < contentNodes.length; j++) {
+      var cPath = contentNodes[j].getAttribute("data-i18n-content").split(".");
+      var cText = get(dict, cPath);
+      if (cText !== null) contentNodes[j].setAttribute("content", cText);
+    }
+
+    var buttons = document.querySelectorAll(".lang-switch button");
+    for (var k = 0; k < buttons.length; k++) {
+      var isActive = buttons[k].getAttribute("data-testid") === "lang-" + lang;
+      buttons[k].classList.toggle("active", isActive);
+      buttons[k].setAttribute("aria-pressed", isActive ? "true" : "false");
+    }
+  }
+
+  function setLang(lang) {
+    if (SUPPORTED.indexOf(lang) === -1) return;
+    saveLang(lang);
+    applyTexts(lang);
+  }
+
+  function initMenu() {
+    var button = document.querySelector("[data-testid='menu']");
+    var nav = document.getElementById("site-nav");
+    if (!button || !nav) return;
+    button.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  function init() {
+    var initial = getSavedLang() || "kk";
+    applyTexts(initial);
+    initMenu();
+
+    var buttons = document.querySelectorAll(".lang-switch button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener("click", function () {
+        var testId = this.getAttribute("data-testid") || "";
+        setLang(testId.replace("lang-", ""));
+      });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
