@@ -249,13 +249,27 @@ section {
   }
 }
 
-/* TODO item */
-.todo-item {
-  background: var(--todo-bg);
-  color: var(--todo-text);
-  border: 1px dashed var(--todo-text);
-  border-radius: 8px;
-  padding: 0.5rem 0.75rem;
+.contact-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.contact-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+}
+
+.contact-list strong {
+  min-width: 4.5rem;
+}
+
+.contact-list a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
 }
 
 footer {

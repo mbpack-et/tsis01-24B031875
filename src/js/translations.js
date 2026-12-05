@@ -59,7 +59,8 @@ window.SITE_TRANSLATIONS = {
     },
     contact: {
       title: "Байланыс",
-      todo: "TODO: ашық сілтеме қосылады"
+      githubLabel: "GitHub",
+      emailLabel: "Outlook"
     },
     privacy: {
       title: "Құпиялық",
@@ -128,7 +129,8 @@ window.SITE_TRANSLATIONS = {
     },
     contact: {
       title: "Контакты",
-      todo: "TODO: здесь будет публичная ссылка"
+      githubLabel: "GitHub",
+      emailLabel: "Outlook"
     },
     privacy: {
       title: "Приватность",
@@ -197,7 +199,8 @@ window.SITE_TRANSLATIONS = {
     },
     contact: {
       title: "Contact",
-      todo: "TODO: a public link will be added here"
+      githubLabel: "GitHub",
+      emailLabel: "Outlook"
     },
     privacy: {
       title: "Privacy",
