@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="pageTitle">[NAME] — жеке сайты</title>
-  <meta name="description" data-i18n-content="metaDescription" content="Студенттің жеке сайты">
+  <title data-i18n="pageTitle">Нияз Мамедов — жеке сайты</title>
+  <meta name="description" data-i18n-content="metaDescription" content="KBTU студентінің жеке сайты">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipToContent">Негізгі мазмұнға өту</a>
 
   <header class="site-header">
-    <a href="#intro" class="site-name" data-i18n="siteName">[NAME]</a>
+    <a href="#intro" class="site-name" data-i18n="siteName">Нияз Мамедов</a>
     <button class="menu-button" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
       <span data-i18n="menuButton">Мәзір</span>
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -40,50 +40,86 @@
   <main id="main">
     <section id="intro" data-section="intro">
       <h1 data-i18n="intro.title">Сәлеметсіз бе!</h1>
-      <p data-i18n="intro.text">Мен — [NAME], KBTU студентіміз, мамандығы: [MAJOR].</p>
+      <p data-i18n="intro.text">Мен — Нияз Мамедов, KBTU-дің 3-курс студентіміз, мамандығы: Ақпараттық желілер.</p>
     </section>
 
     <section id="education" data-section="education">
       <h2 data-i18n="education.title">Білім</h2>
-      <ul>
-        <li data-i18n="education.university">Университет: KBTU, мамандығы — [MAJOR]</li>
-        <li data-i18n="education.school">Мектеп: [SCHOOL]</li>
-      </ul>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <h3 data-i18n="education.schoolTitle">№19 мектеп, Көкшетау</h3>
+          <p data-i18n="education.schoolText">Толық оқуын аяқтады.</p>
+        </li>
+        <li class="timeline-item">
+          <h3 data-i18n="education.uniTitle">KBTU</h3>
+          <p data-i18n="education.uniText">Қазіргі уақытта 3-курс студентімін, мамандығы — Ақпараттық желілер.</p>
+        </li>
+      </ol>
     </section>
 
     <section id="subjects" data-section="subjects">
       <h2 data-i18n="subjects.title">Пәндер</h2>
-      <ul class="todo-list" data-i18n="subjects.todo"><li>TODO: пәндер тізімі</li></ul>
+      <div class="card-grid">
+        <article class="card">
+          <h3 data-i18n="subjects.algorithmsTitle">Алгоритмдер және деректер құрылымдары</h3>
+          <p data-i18n="subjects.algorithmsText">Деректерді ұйымдастыру және олармен тиімді жұмыс істеу әдістері.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.networksTitle">Компьютерлік желілер</h3>
+          <p data-i18n="subjects.networksText">Компьютерлер мен желі құрылғыларының бір-бірімен қалай байланысатыны.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.progTitle">Программалау принциптері 1 және 2</h3>
+          <p data-i18n="subjects.progText">Бағдарламалаудың негіздері: айнымалылар, шарттар, циклдер және функциялар.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.dbTitle">Деректер қоры</h3>
+          <p data-i18n="subjects.dbText">Деректерді сақтау, сұрау және басқару жолдары.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="subjects.archTitle">Компьютер архитектурасы</h3>
+          <p data-i18n="subjects.archText">Компьютердің ішкі құрылысы: процессор, жад және олардың жұмысы.</p>
+        </article>
+      </div>
     </section>
 
     <section id="activities" data-section="activities">
       <h2 data-i18n="activities.title">Сабақтан тыс жұмыс</h2>
-      <ul class="todo-list" data-i18n="activities.todo"><li>TODO: сабақтан тыс жұмыстар</li></ul>
+      <h3 data-i18n="activities.hobbiesTitle">Сүйікті істер</h3>
+      <ul data-i18n-array="activities.hobbies"></ul>
+      <h3 data-i18n="activities.achievementsTitle">Жетістіктер</h3>
+      <ul>
+        <li data-i18n="activities.olympiads">Мектеп олимпиадаларына қатыстым.</li>
+        <li data-i18n="activities.admission">KBTU-ге оқуға түстім.</li>
+      </ul>
     </section>
 
     <section id="projects" data-section="projects">
       <h2 data-i18n="projects.title">Жобалар</h2>
-      <ul class="todo-list" data-i18n="projects.todo"><li>TODO: жобалар</li></ul>
+      <article class="card">
+        <h3 data-i18n="projects.siteTitle">Жеке сайтым</h3>
+        <p data-i18n="projects.siteText">Үш тілде және мобильді құрылғыларға бейімделген сайт, Bolt көмегімен жасалды.</p>
+      </article>
     </section>
 
     <section id="plans" data-section="plans">
       <h2 data-i18n="plans.title">Жоспарлар</h2>
-      <ul class="todo-list" data-i18n="plans.todo"><li>TODO: болашақ жоспарлар</li></ul>
+      <p data-i18n="plans.text">Ақпараттық технология саласында өз жолымды тауып, үздіксіз даму.</p>
     </section>
 
     <section id="contact" data-section="contact">
       <h2 data-i18n="contact.title">Байланыс</h2>
-      <p><a href="[HTTPS LINK]" rel="noopener" data-i18n="contact.link">Ашық байланыс сілтемесі</a></p>
+      <p class="todo-item" data-i18n="contact.todo">TODO: ашық сілтеме қосылады</p>
     </section>
 
     <section id="privacy" data-section="privacy">
       <h2 data-i18n="privacy.title">Құпиялық</h2>
-      <p data-i18n="privacy.text">Бұл сайтта телефон нөмірі, үй мекенжайы, бағалар немесе құжаттар жарияланбайды.</p>
+      <p data-i18n="privacy.text">Бұл сайтта телефон нөмірі, үй мекенжайы, бағалар немесе құжаттар жарияланбайды. Тек таңдалған тіл браузерде сақталады.</p>
     </section>
   </main>
 
   <footer>
-    <p data-i18n="footer.text">© 2026 [NAME]. Барлық құқықтар қорғалған.</p>
+    <p data-i18n="footer.text">© 2026 Нияз Мамедов</p>
   </footer>
 
   <script src="js/translations.js"></script>

@@ -1,9 +1,9 @@
 /* All site text in Kazakh (kk), Russian (ru), English (en). */
 window.SITE_TRANSLATIONS = {
   kk: {
-    metaDescription: "KBTU студентінің жеке сайты: білім, пәндер, жобалар мен байланыс.",
-    pageTitle: "[NAME] — жеке сайты",
-    siteName: "[NAME]",
+    metaDescription: "Нияз Мамедов — KBTU студентінің жеке сайты: білім, пәндер, жобалар мен байланыс.",
+    pageTitle: "Нияз Мамедов — жеке сайты",
+    siteName: "Нияз Мамедов",
     skipToContent: "Негізгі мазмұнға өту",
     menuButton: "Мәзір",
     nav: {
@@ -18,45 +18,61 @@ window.SITE_TRANSLATIONS = {
     },
     intro: {
       title: "Сәлеметсіз бе!",
-      text: "Мен — [NAME], KBTU студентіміз, мамандығы: [MAJOR]."
+      text: "Мен — Нияз Мамедов, KBTU-дің 3-курс студентіміз, мамандығы: Ақпараттық желілер."
     },
     education: {
       title: "Білім",
-      university: "Университет: KBTU, мамандығы — [MAJOR]",
-      school: "Мектеп: [SCHOOL]"
+      schoolTitle: "№19 мектеп, Көкшетау",
+      schoolText: "Толық оқуын аяқтады.",
+      uniTitle: "KBTU",
+      uniText: "Қазіргі уақытта 3-курс студентімін, мамандығы — Ақпараттық желілер."
     },
     subjects: {
       title: "Пәндер",
-      todo: "TODO: пәндер тізімі"
+      algorithmsTitle: "Алгоритмдер және деректер құрылымдары",
+      algorithmsText: "Деректерді ұйымдастыру және олармен тиімді жұмыс істеу әдістері.",
+      networksTitle: "Компьютерлік желілер",
+      networksText: "Компьютерлер мен желі құрылғыларының бір-бірімен қалай байланысатыны.",
+      progTitle: "Программалау принциптері 1 және 2",
+      progText: "Бағдарламалаудың негіздері: айнымалылар, шарттар, циклдер және функциялар.",
+      dbTitle: "Деректер қоры",
+      dbText: "Деректерді сақтау, сұрау және басқару жолдары.",
+      archTitle: "Компьютер архитектурасы",
+      archText: "Компьютердің ішкі құрылысы: процессор, жад және олардың жұмысы."
     },
     activities: {
       title: "Сабақтан тыс жұмыс",
-      todo: "TODO: сабақтан тыс жұмыстар"
+      hobbiesTitle: "Сүйікті істер",
+      hobbies: ["Оқу", "Фильмдер", "Видео ойындар", "Музыка", "Бағдарламалау", "Компьютер архитектурасы"],
+      achievementsTitle: "Жетістіктер",
+      olympiads: "Мектеп олимпиадаларына қатыстым.",
+      admission: "KBTU-ге оқуға түстім."
     },
     projects: {
       title: "Жобалар",
-      todo: "TODO: жобалар"
+      siteTitle: "Жеке сайтым",
+      siteText: "Үш тілде және мобильді құрылғыларға бейімделген сайт, Bolt көмегімен жасалды."
     },
     plans: {
       title: "Жоспарлар",
-      todo: "TODO: болашақ жоспарлар"
+      text: "Ақпараттық технология саласында өз жолымды тауып, үздіксіз даму."
     },
     contact: {
       title: "Байланыс",
-      link: "Ашық байланыс сілтемесі"
+      todo: "TODO: ашық сілтеме қосылады"
     },
     privacy: {
       title: "Құпиялық",
-      text: "Бұл сайтта телефон нөмірі, үй мекенжайы, бағалар немесе құжаттар жарияланбайды."
+      text: "Бұл сайтта телефон нөмірі, үй мекенжайы, бағалар немесе құжаттар жарияланбайды. Тек таңдалған тіл браузерде сақталады."
     },
     footer: {
-      text: "© 2026 [NAME]. Барлық құқықтар қорғалған."
+      text: "© 2026 Нияз Мамедов"
     }
   },
   ru: {
-    metaDescription: "Личный сайт студента KBTU: образование, предметы, проекты и контакты.",
-    pageTitle: "[NAME] — личный сайт",
-    siteName: "[NAME]",
+    metaDescription: "Нияз Мамедов — личный сайт студента KBTU: образование, предметы, проекты и контакты.",
+    pageTitle: "Нияз Мамедов — личный сайт",
+    siteName: "Нияз Мамедов",
     skipToContent: "Перейти к основному содержанию",
     menuButton: "Меню",
     nav: {
@@ -71,45 +87,61 @@ window.SITE_TRANSLATIONS = {
     },
     intro: {
       title: "Здравствуйте!",
-      text: "Я — [NAME], студент KBTU, специальность: [MAJOR]."
+      text: "Я — Нияз Мамедов, студент 3 курса KBTU, специальность: Информационные сети."
     },
     education: {
       title: "Образование",
-      university: "Университет: KBTU, специальность — [MAJOR]",
-      school: "Школа: [SCHOOL]"
+      schoolTitle: "Школа №19, Кокшетау",
+      schoolText: "Окончил полное обучение.",
+      uniTitle: "KBTU",
+      uniText: "Сейчас учусь на 3 курсе, специальность — Информационные сети."
     },
     subjects: {
       title: "Предметы",
-      todo: "TODO: список предметов"
+      algorithmsTitle: "Алгоритмы и структуры данных",
+      algorithmsText: "Способы организации данных и эффективной работы с ними.",
+      networksTitle: "Компьютерные сети",
+      networksText: "Как компьютеры и сетевые устройства связываются друг с другом.",
+      progTitle: "Принципы программирования 1 и 2",
+      progText: "Основы программирования: переменные, условия, циклы и функции.",
+      dbTitle: "Базы данных",
+      dbText: "Способы хранения, запроса и управления данными.",
+      archTitle: "Архитектура компьютера",
+      archText: "Внутреннее устройство компьютера: процессор, память и их работа."
     },
     activities: {
-      title: "Внеучебная деятельность",
-      todo: "TODO: внеучебные занятия"
+      title: "Вне учёбы",
+      hobbiesTitle: "Увлечения",
+      hobbies: ["Чтение", "Фильмы", "Видеоигры", "Музыка", "Программирование", "Архитектура компьютера"],
+      achievementsTitle: "Достижения",
+      olympiads: "Участвовал в нескольких школьных олимпиадах.",
+      admission: "Поступил в KBTU."
     },
     projects: {
       title: "Проекты",
-      todo: "TODO: проекты"
+      siteTitle: "Личный сайт",
+      siteText: "Сайт на трёх языках, адаптивный, создан с помощью ИИ в Bolt."
     },
     plans: {
       title: "Планы",
-      todo: "TODO: планы на будущее"
+      text: "Найти свой путь в IT и продолжать развиваться в этой сфере."
     },
     contact: {
       title: "Контакты",
-      link: "Публичная ссылка для связи"
+      todo: "TODO: здесь будет публичная ссылка"
     },
     privacy: {
       title: "Приватность",
-      text: "На сайте не публикуются номер телефона, домашний адрес, оценки или документы."
+      text: "На сайте не публикуются номер телефона, домашний адрес, оценки или документы. В браузере сохраняется только выбранный язык."
     },
     footer: {
-      text: "© 2026 [NAME]. Все права защищены."
+      text: "© 2026 Нияз Мамедов"
     }
   },
   en: {
-    metaDescription: "Personal website of a KBTU student: education, subjects, projects and contact.",
-    pageTitle: "[NAME] — personal site",
-    siteName: "[NAME]",
+    metaDescription: "Niyaz Mamedov — personal website of a KBTU student: education, subjects, projects and contact.",
+    pageTitle: "Niyaz Mamedov — personal site",
+    siteName: "Niyaz Mamedov",
     skipToContent: "Skip to main content",
     menuButton: "Menu",
     nav: {
@@ -124,39 +156,55 @@ window.SITE_TRANSLATIONS = {
     },
     intro: {
       title: "Hello!",
-      text: "I am [NAME], a student at KBTU, majoring in [MAJOR]."
+      text: "I am Niyaz Mamedov, a 3rd-year student at KBTU, majoring in Information Networks."
     },
     education: {
       title: "Education",
-      university: "University: KBTU, major — [MAJOR]",
-      school: "High school: [SCHOOL]"
+      schoolTitle: "School No. 19, Kokshetau",
+      schoolText: "Completed full schooling.",
+      uniTitle: "KBTU",
+      uniText: "Currently in my 3rd year, majoring in Information Networks."
     },
     subjects: {
       title: "Subjects",
-      todo: "TODO: list of subjects"
+      algorithmsTitle: "Algorithms and Data Structures",
+      algorithmsText: "Ways of organizing data and working with it efficiently.",
+      networksTitle: "Computer Networks",
+      networksText: "How computers and network devices communicate with each other.",
+      progTitle: "Programming Principles 1 and 2",
+      progText: "Foundations of programming: variables, conditions, loops and functions.",
+      dbTitle: "Databases",
+      dbText: "Ways of storing, querying and managing data.",
+      archTitle: "Computer Architecture",
+      archText: "The inner workings of a computer: processor, memory and how they operate."
     },
     activities: {
       title: "Activities",
-      todo: "TODO: extracurricular activities"
+      hobbiesTitle: "Hobbies",
+      hobbies: ["Reading", "Films", "Video games", "Music", "Programming", "Computer architecture"],
+      achievementsTitle: "Achievements",
+      olympiads: "Took part in several school olympiads.",
+      admission: "Admitted to KBTU."
     },
     projects: {
       title: "Projects",
-      todo: "TODO: projects"
+      siteTitle: "This personal website",
+      siteText: "A website in three languages, responsive, built with AI assistance in Bolt."
     },
     plans: {
       title: "Future plans",
-      todo: "TODO: future plans"
+      text: "To find my path in IT and keep growing in this field."
     },
     contact: {
       title: "Contact",
-      link: "Public contact link"
+      todo: "TODO: a public link will be added here"
     },
     privacy: {
       title: "Privacy",
-      text: "This site does not publish a phone number, home address, grades or documents."
+      text: "This site publishes no phone number, home address, grades or documents. Only the selected language is saved in the browser."
     },
     footer: {
-      text: "© 2026 [NAME]. All rights reserved."
+      text: "© 2026 Niyaz Mamedov"
     }
   }
 };

@@ -29,6 +29,15 @@
     return typeof value === "string" ? value : null;
   }
 
+  function applyArray(node, items) {
+    node.textContent = "";
+    for (var i = 0; i < items.length; i++) {
+      var li = document.createElement("li");
+      li.textContent = items[i];
+      node.appendChild(li);
+    }
+  }
+
   function applyTexts(lang) {
     var dict = window.SITE_TRANSLATIONS[lang];
     if (!dict) return;
@@ -44,8 +53,16 @@
     var nodes = document.querySelectorAll("[data-i18n]");
     for (var i = 0; i < nodes.length; i++) {
       var path = nodes[i].getAttribute("data-i18n").split(".");
-      var text = get(dict, path);
-      if (text !== null) nodes[i].textContent = text;
+      var value = get(dict, path);
+      if (value !== null) nodes[i].textContent = value;
+    }
+
+    var listNodes = document.querySelectorAll("[data-i18n-array]");
+    for (var a = 0; a < listNodes.length; a++) {
+      var aPath = listNodes[a].getAttribute("data-i18n-array").split(".");
+      var items = dict;
+      for (var p = 0; p < aPath.length && items != null; p++) items = items[aPath[p]];
+      if (Array.isArray(items)) applyArray(listNodes[a], items);
     }
 
     var contentNodes = document.querySelectorAll("[data-i18n-content]");
