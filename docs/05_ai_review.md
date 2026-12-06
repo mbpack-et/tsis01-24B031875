@@ -28,14 +28,16 @@ The AI received the project requirements, the static HTML/CSS/JavaScript reposit
 | R-01 | Use GitHub and Outlook links in the Contact section | Accepted | Both links are public and match the approved privacy list | `src/index.html`, browser contact check |
 | R-02 | Replace the Intro greeting with name, tagline, and paragraph | Accepted | It follows the exact requested content and localizes fully | `src/js/translations.js`, `src/index.html`, T-01 to T-03 |
 | R-03 | Make contact entries rectangular content cards | Accepted | It improves scanability and touch usability at 375 px | `src/css/style.css`, T-06 |
-| R-04 | Add a blue accent border to the Intro section | Fixed then accepted | The first CSS version exposed a selector mistake during review; the border was corrected to `#intro` and validated | `src/css/style.css` |
+| R-04 | Close the mobile menu after link/language selection and add a header stacking fix | Accepted and corrected | Browser results showed the menu could remain open or overlap content; the close helper and z-index/anchor offsets were applied | `src/js/i18n.js`, `src/css/style.css` |
 | R-05 | Add project imagery or decorative hero assets | Rejected | No images or third-party assets were supplied, and the requirement did not need extra downloaded media | `LICENSES.md`, privacy inventory |
 
 ## Accepted, corrected, and rejected summary
 
 - Accepted suggestions: R-01, R-02, R-03.
-- Corrected suggestion: R-04.
+- Accepted and corrected suggestion: R-04.
 - Rejected suggestion: R-05.
+
+The repository therefore documents at least three accepted suggestions, one corrected suggestion, and one rejected suggestion. It does not claim that every screenshot or Bolt.new chat response was exported.
 
 ## Human verification
 

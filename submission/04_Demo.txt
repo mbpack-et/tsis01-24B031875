@@ -10,8 +10,14 @@ InfinityFree
 Protocol:
 HTTPS
 
-Release Tag:
+Commit/Release identifier:
 v1.0
+
+Current local HEAD:
+c1ecc94f82438cab64a8b6541b62a146a72a7f15
+
+Local tag status:
+No local v1.0 tag was found during the repository audit.
 
 Authentication:
 No authentication. Test login is not required.
@@ -21,3 +27,9 @@ Kazakh, Russian, English
 
 Last deployment/testing date:
 2026-12-06
+
+Known limitations:
+- No authentication or server-side functionality
+- Public HTTPS availability depends on InfinityFree
+- No local v1.0 Git tag was found
+- Independent second-browser and real-phone checks remain manual

@@ -44,6 +44,15 @@
 
     document.documentElement.setAttribute("lang", lang);
 
+    var nav = document.querySelector(".site-nav");
+    if (nav) nav.setAttribute("aria-label", dict.nav.ariaLabel || "Site");
+
+    var langSwitch = document.querySelector(".lang-switch");
+    if (langSwitch) langSwitch.setAttribute("aria-label", dict.nav.languageLabel || "Language");
+
+    var menuButton = document.querySelector("[data-testid='menu']");
+    if (menuButton) menuButton.setAttribute("aria-label", dict.menuButton || "Menu");
+
     var title = document.querySelector("title");
     if (title) title.textContent = dict.pageTitle;
 

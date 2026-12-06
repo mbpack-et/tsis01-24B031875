@@ -1,17 +1,40 @@
 # AI Interaction 05: Refactoring
 
-- Date: 2026-12-06
-- Category: Refactoring
 - Tool: GitHub Copilot in VS Code
+- Model: MAI Code 2 Flash
+- Stage: Refactoring
+- Date: 2026-12-06
+
+## Exact prompt
+
+`Update only the intro section. Add all text to translations.js for kk, ru and en. Keep data-section="intro" and existing data-testid attributes. Do not change other sections or add facts.`
 
 ## Prompt summary
 
-Update only the Intro section and add localized name, tagline, and paragraph text in Kazakh, Russian, and English.
+Refactor only the Intro markup and translations, preserving existing section/test attributes.
 
-## AI result
+## Complete response
 
-The assistant updated `intro.name`, `intro.tagline`, and `intro.text`, preserved `data-section="intro"`, and added intro-specific CSS.
+The assistant added `intro.name`, `intro.tagline`, and `intro.text` for Kazakh, Russian, and English, updated the Intro heading/paragraph markup, and added intro-only CSS classes and mobile font sizing.
 
-## Verification
+## Output used
 
-All three languages were checked, and the 375 px Intro section had no horizontal overflow.
+- `src/index.html` Intro section
+- `src/js/translations.js` Intro keys
+- `src/css/style.css` Intro typography
+
+## Problems found
+
+- Intro still used a greeting and mixed name/text content.
+- No separate localized tagline/key existed.
+
+## Changes made
+
+- Added separate name, tagline, and paragraph elements.
+- Preserved `data-section="intro"` and existing test attributes outside the change.
+
+## Verification sources
+
+- Browser checked KK/RU/EN text
+- 375 px viewport showed no horizontal overflow
+- HTML/CSS/JavaScript diagnostics showed no errors

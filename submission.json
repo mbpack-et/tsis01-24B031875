@@ -1,6 +1,6 @@
 {
  "student_id": "24B031875",
- "full_name": "Нияз Мамедов",
+ "full_name": "Mamedov Niyaz",
  "group": "Tue, 16 - 19",
  "site_url": "https://mamedovniyaz.free.nf/",
  "repo_url": "https://github.com/mbpack-et/tsis01-24B031875",
@@ -9,5 +9,5 @@
  "vibe_project_url": "",
  "languages": ["kk", "ru", "en"],
  "has_auth": false,
- "known_limitations": []
+ "known_limitations": ["The public free subdomain availability depends on the hosting provider.","There is no authentication or server-side functionality."]
 }

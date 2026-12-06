@@ -14,7 +14,9 @@ window.SITE_TRANSLATIONS = {
       projects: "Жобалар",
       plans: "Жоспарлар",
       contact: "Байланыс",
-      privacy: "Құпиялық"
+      privacy: "Құпиялық",
+      ariaLabel: "Сайт навигациясы",
+      languageLabel: "Тіл"
     },
     intro: {
       name: "Нияз Мамедов",
@@ -85,7 +87,9 @@ window.SITE_TRANSLATIONS = {
       projects: "Проекты",
       plans: "Планы",
       contact: "Контакты",
-      privacy: "Приватность"
+      privacy: "Приватность",
+      ariaLabel: "Навигация по сайту",
+      languageLabel: "Язык"
     },
     intro: {
       name: "Нияз Мамедов",
@@ -156,7 +160,9 @@ window.SITE_TRANSLATIONS = {
       projects: "Projects",
       plans: "Plans",
       contact: "Contact",
-      privacy: "Privacy"
+      privacy: "Privacy",
+      ariaLabel: "Site navigation",
+      languageLabel: "Language"
     },
     intro: {
       name: "Niyaz Mamedov",

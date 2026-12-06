@@ -19,3 +19,17 @@ US-03,user-story,,As a recruiter I want to inspect subjects and skills,Should,1
 US-04,user-story,,As a mobile visitor I want responsive navigation,Must,2
 US-05,user-story,,As a visitor I want public professional contact links,Must,2
 US-06,user-story,,As a multilingual visitor I want complete language switching,Must,2
+US-07,user-story,,As a visitor I want Activities Projects and Future Plans to be available,Should,1
+US-08,user-story,,As a privacy-conscious visitor I want a clear Privacy section,Must,1
+AC-01,AC,US-01,"Given the Home section is open, When the page renders, Then the name, tagline, and paragraph are visible",Must,1
+AC-02,AC,US-02,"Given the Education section is open, When the page renders, Then KBTU, the major, and School No. 19 are visible",Must,1
+AC-03,AC,US-03,"Given the Subjects section is open, When the page renders, Then subject titles and descriptions are visible",Must,1
+AC-04,AC,US-04,"Given the viewport is 375 px wide, When the mobile menu is used, Then all sections remain reachable without horizontal overflow",Must,2
+AC-05,AC,US-05,"Given the Contact section is open, When GitHub or Outlook is selected, Then the corresponding public destination opens",Must,2
+AC-06,AC,US-06,"Given a language is selected, When the page updates and reloads, Then the interface uses the selected KK RU or EN language",Must,2
+AC-07,AC,US-07,"Given the Activities Projects and Plans sections exist, When the page is loaded, Then all supplied content sections are visible",Should,1
+AC-08,AC,US-08,"Given the Privacy section is open, When the page renders, Then the privacy statement is visible",Must,1
+AC-09,AC,US-04,"Given keyboard-only navigation is used, When Tab and Enter are used, Then controls remain usable and focus is visible",Must,2
+AC-10,AC,US-06,"Given browser storage is blocked, When a language is selected, Then switching still works for the current visit",Should,2
+AC-11,AC,US-04,"Given the public site is opened, When HTTP or HTTPS is checked, Then HTTPS works without missing assets or insecure resources",Must,2
+AC-12,AC,US-04,"Given the deployed site is opened on a real device, When all sections load, Then the deployed content and assets work",Must,2

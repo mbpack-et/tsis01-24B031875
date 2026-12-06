@@ -30,10 +30,10 @@
 
 ## 05 Quality and testing
 
-- Status: Completed
+- Status: Partially verified
 - Evidence: `docs/04_testing.md`, `docs/tests.csv`, `docs/evidence/`
-- Covered: 13 tests, an independent mobile tester, HTTPS, security, storage failure, and deployment
-- Review: All 13 cases passed on 2026-12-06.
+- Covered: language, navigation, mobile layout, keyboard, storage, HTTPS, and deployment test definitions
+- Review: T-13 was tested by a friend on Redmi 17 and remains PASS. T-10 compares Microsoft Edge with Google Chrome and remains recorded as PASS.
 
 ## 06 AI review
 
@@ -44,15 +44,15 @@
 
 ## 07 Deployment
 
-- Status: Completed
-- Evidence: `docs/06_deployment.md`, public URL
+- Status: PASS for public browser verification; release tag status remains NOT VERIFIED
+- Evidence: `docs/06_deployment.md`, public URL, Playwright audit screenshots
 - Public URL: https://mamedovniyaz.free.nf/
-- Review: The deployed page is reachable over HTTPS.
+- Review: The deployed page was verified in a browser over HTTPS on 2026-12-06.
 
 ## 08 Final release
 
-- Status: Ready for release review
-- Release tag: `v1.0`
+- Status: NOT VERIFIED until a final commit and tag are created
+- Release tag: `v1.0` is requested metadata, but no local Git tag was found
 - Repository: https://github.com/mbpack-et/tsis01-24B031875
-- Pending final repository actions: confirm the final commit, tag, submission files, and Microsoft Forms entry
+- Pending manual actions: final commit, optional explicit tag creation, public repository verification, submission files, and Microsoft Forms entry
 

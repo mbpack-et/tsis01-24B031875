@@ -50,12 +50,18 @@ The deployed website includes Home, Education, Subjects, Activities, Projects, F
 
 | ID | User story | Acceptance criteria |
 | --- | --- | --- |
-| US-01 | As a visitor, I want a clear introduction so I can understand the student's profile. | AC-01: the name, tagline, and introduction text are visible on Home. |
-| US-02 | As an evaluator, I want to review education so I can confirm KBTU and the major. | AC-02: the Education section shows KBTU, Information Networks, and School No. 19. |
-| US-03 | As a recruiter, I want to inspect subjects so I can understand the skill area. | AC-03: all subject entries have titles and descriptions. |
-| US-04 | As a mobile visitor, I want responsive navigation so I can reach every section. | AC-04: at 375 px, the menu opens and closes and no horizontal scroll appears. |
-| US-05 | As a visitor, I want public contact links so I can connect professionally. | AC-05: GitHub and Outlook links are visible and function. |
-| US-06 | As a multilingual visitor, I want language switching so I can read the site comfortably. | AC-06: switching to KK/RU/EN changes the interface and persists after reload. |
+| US-01 | As a visitor, I want a clear introduction so I can understand the student's profile. | AC-01: Given the Home section is open, When the page renders, Then the name, tagline, and paragraph are visible. |
+| US-02 | As an evaluator, I want to review education so I can confirm KBTU and the major. | AC-02: Given the Education section is open, When the page renders, Then KBTU, the major, and School No. 19 are visible. |
+| US-03 | As a recruiter, I want to inspect subjects so I can understand the skill area. | AC-03: Given the Subjects section is open, When the page renders, Then subject titles and descriptions are visible. |
+| US-04 | As a mobile visitor, I want responsive navigation so I can reach every section. | AC-04: Given the viewport is 375 px wide, When the mobile menu is used, Then sections remain reachable without horizontal overflow. |
+| US-05 | As a visitor, I want public contact links so I can connect professionally. | AC-05: Given the Contact section is open, When GitHub or Outlook is selected, Then the corresponding public destination opens. |
+| US-06 | As a multilingual visitor, I want language switching so I can read the site comfortably. | AC-06: Given a language is selected, When the page updates and reloads, Then the selected KK, RU, or EN interface is retained. |
+| US-07 | As a visitor, I want activities, projects, and future plans in one site. | AC-07: Given those sections exist, When the page is loaded, Then all supplied content sections are visible. |
+| US-08 | As a privacy-conscious visitor, I want to understand published information. | AC-08: Given the Privacy section is open, When the page renders, Then the privacy statement is visible. |
+| US-04 | As a keyboard-only visitor, I want accessible controls. | AC-09: Given keyboard navigation is used, When Tab and Enter are used, Then controls remain usable and focus is visible. |
+| US-06 | As a visitor with restricted browser storage, I want language switching to remain usable. | AC-10: Given browser storage is blocked, When a language is selected, Then switching works for the current visit. |
+| US-04 | As a visitor, I want secure public delivery. | AC-11: Given the public site is opened, When HTTP and HTTPS are checked, Then HTTPS works without insecure or missing assets. |
+| US-04 | As a mobile visitor, I want the deployed site to work on a real device. | AC-12: Given the deployed site is opened on a real device, When all sections load, Then deployed content and assets work. |
 
 ## Constraints
 

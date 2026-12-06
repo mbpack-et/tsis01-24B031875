@@ -4,7 +4,7 @@ A responsive personal portfolio website created for the Software Engineering cou
 
 ## Student
 
-- Full name: Niyaz Mamedov
+- Full name: Mamedov Niyaz
 - Student ID: 24B031875
 - Group: Tue, 16 - 19
 - University: Kazakh-British Technical University (KBTU)
@@ -16,8 +16,8 @@ A responsive personal portfolio website created for the Software Engineering cou
 - GitHub repository: https://github.com/mbpack-et/tsis01-24B031875
 - GitHub profile: https://github.com/mbpack-et
 - Outlook: n_mamedov@kbtu.kz
-- Release tag: `v1.0`
-- AI platform: Bolt.new,Copilot 
+- Release tag: `v1.0` (requested metadata; no local Git tag was found)
+- AI platform: Bolt.new, GitHub Copilot
 - Analysis assistant: GitHub Copilot in VS Code
 
 ## Features
@@ -58,17 +58,27 @@ Open http://localhost:5500 in a browser.
 ```text
 src/
 ├── index.html
-├── css/
-│   └── style.css
+├── css/style.css
 └── js/
     ├── i18n.js
     └── translations.js
 
+ai/
 docs/
+├── 01_requirements.md
+├── 02_content_privacy.md
+├── 03_design.md
 ├── 04_testing.md
+├── 05_ai_review.md
+├── 06_deployment.md
+├── 07_reflection.md
+├── 08_checkpoints.md
+├── requirements.csv
 ├── tests.csv
+├── diagrams/
 └── evidence/
 
+submission/
 AGENTS.md
 LICENSES.md
 README.md
@@ -77,13 +87,13 @@ submission.json
 
 ## Testing
 
-The testing record contains 13 test cases covering multilingual behavior, navigation, responsive layout, contact links, browser storage, keyboard accessibility, compatibility, HTTPS, and deployment.
+The testing record contains 16 test rows covering multilingual behavior, navigation, responsive layout, contact links, browser storage, keyboard accessibility, compatibility, HTTPS, deployment, Activities/Projects/Plans, and Privacy.
 
 - Detailed record: [docs/04_testing.md](docs/04_testing.md)
 - Test data: [docs/tests.csv](docs/tests.csv)
 - Evidence: [docs/evidence](docs/evidence)
 
-All 13 recorded cases passed during the 2026-12-06 testing round.
+Live browser reruns verify language, 375 px layout, storage failure, keyboard focus, public HTTPS delivery, and section rendering. T-13 was tested by a friend on Redmi 17. Browser compatibility uses Microsoft Edge as the original browser and Google Chrome as the second browser.
 
 ## Privacy and Public Information
 

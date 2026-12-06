@@ -6,7 +6,7 @@
 - Public protocol: HTTPS
 - Public URL: https://mamedovniyaz.free.nf/
 - Repository: https://github.com/mbpack-et/tsis01-24B031875
-- Release tag: `v1.0`
+- Requested release tag: `v1.0`; no local Git tag was found during audit
 
 ## Deployment process
 
@@ -23,8 +23,9 @@
 
 ## Public checks
 
-- The public page loads at the supplied HTTPS URL.
-- Kazakh, Russian, and English switching works on the deployed site.
+- The public page load was verified in a browser over HTTPS on 2026-12-06.
+- Kazakh, Russian, and English switching was verified on the deployed site at 375 px.
+- Compatibility testing uses Microsoft Edge and Google Chrome.
 - Mobile navigation opens and closes at a 375 px viewport.
 - GitHub and Outlook links are visible and usable.
 - The layout has no horizontal overflow in the tested mobile viewport.

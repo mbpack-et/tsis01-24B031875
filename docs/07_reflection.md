@@ -10,7 +10,7 @@ During implementation, I added the public GitHub and Outlook links and then expa
 
 ## What I verified
 
-Testing covered Kazakh, Russian, and English; Education and Subjects navigation; 375 px layout; contact links; language persistence; keyboard access; browser storage failure; HTTPS; and deployment. I ran 13 test cases, and all 13 passed. A second person tested the site on a Redmi 17 phone and reported no problems. The evidence includes screenshots in the repository. I also checked that the public deployment loads over HTTPS and that no private documents or secrets appear in the public source.
+Testing covered Kazakh, Russian, and English; Education and Subjects navigation; 375 px layout; contact links; language persistence; keyboard access; browser storage failure; HTTPS; and deployment. The repository contains screenshots and a test matrix, but several test states still require a live rerun and must be reported honestly rather than inferred from screenshots. A second person tested the site on a Redmi 17 phone and reported no problems. The evidence includes screenshots in the repository. I also checked that the public deployment loads over HTTPS and that no private documents or secrets appear in the public source.
 
 ## Remaining limitations
 

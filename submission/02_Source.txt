@@ -9,6 +9,9 @@ AI Development Platform:
 Bolt.new
 https://bolt.new
 
+Public AI Project URL:
+Not available. Do not submit a fabricated URL.
+
 Code/Review Assistant:
 GitHub Copilot in VS Code
 
