@@ -1,0 +1,21 @@
+id,type,parent,text,priority,iteration
+FR-01,functional,,Display an introduction with the student's name and tagline,Must,1
+FR-02,functional,,Show KBTU, major, and previous School No. 19 in Education,Must,1
+FR-03,functional,,List studied subjects and descriptions,Must,1
+FR-04,functional,,Present hobbies and achievements,Must,1
+FR-05,functional,,Present portfolio projects,Should,1
+FR-06,functional,,Describe future plans and career direction,Must,1
+FR-07,functional,,Provide GitHub and Outlook contact links,Must,2
+FR-08,functional,,Switch the complete interface to KK RU or EN,Must,2
+NFR-01,non-functional,,Remain usable at 375 px without horizontal overflow,Must,2
+NFR-02,non-functional,,Serve the public deployment over HTTPS,Must,2
+NFR-03,non-functional,,Use semantic HTML and accessible controls,Must,1
+NFR-04,non-functional,,Keep navigation readable on desktop and mobile,Must,2
+NFR-05,non-functional,,Avoid a framework-heavy build for the static website,Should,1
+NFR-06,non-functional,,Persist the selected language across reloads when storage works,Should,2
+US-01,user-story,,As a visitor I want a clear introduction to understand the profile,Must,1
+US-02,user-story,,As an evaluator I want to review education and the major,Must,1
+US-03,user-story,,As a recruiter I want to inspect subjects and skills,Should,1
+US-04,user-story,,As a mobile visitor I want responsive navigation,Must,2
+US-05,user-story,,As a visitor I want public professional contact links,Must,2
+US-06,user-story,,As a multilingual visitor I want complete language switching,Must,2

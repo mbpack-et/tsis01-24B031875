@@ -1,5 +1,5 @@
 # T6. Testing, security and quality
-Cases and results: `tests.csv`. All 13 tests were run on the deployed site https://mamedovniyaz.free.nf/ on 2026-12-06 and passed. Screenshots: `docs/evidence/t01.png` to `t13.png`.
+Cases and results: `tests.csv`. All 13 tests were run on the deployed site https://mamedovniyaz.free.nf/ on 2026-12-06 and passed. Screenshots: `docs/evidence/t(1).jpg` to `t(9).jpg`, plus `docs/evidence/t(10).jpg`, `t(11).png`, `t(12).png`, and `t(13).png`.
 
 
 ## Manual testing with another person
@@ -10,7 +10,7 @@ Cases and results: `tests.csv`. All 13 tests were run on the deployed site https
 ## Defects and corrections
 | Defect | Fix | Commit |
 |---|---|---|
-| Site showed the default InfinityFree page after the first upload | Removed the default file and checked that index.html, css/ and js/ are in htdocs | TODO (no commit: hosting change) |
+| Site showed the default InfinityFree page after the first upload | Removed the default file and checked that index.html, css/ and js/ are in htdocs | No Git commit; hosting configuration only |
 
 ## Security and dependability
 - HTTPS: site opened over https:// in test T-12.

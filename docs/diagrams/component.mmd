@@ -1,0 +1,9 @@
+flowchart TD
+    A[index.html] --> B[Header and Navigation]
+    A --> C[Main Sections]
+    A --> D[Footer]
+    E[style.css] --> B
+    E --> C
+    F[translations.js] --> G[i18n.js]
+    G --> A
+    G --> H[localStorage site-lang]

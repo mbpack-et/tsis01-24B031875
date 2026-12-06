@@ -1,0 +1,23 @@
+Student: Niyaz Mamedov
+Student ID: 24B031875
+
+Live Website:
+https://mamedovniyaz.free.nf/
+
+Hosting Platform:
+InfinityFree
+
+Protocol:
+HTTPS
+
+Release Tag:
+v1.0
+
+Authentication:
+No authentication. Test login is not required.
+
+Languages:
+Kazakh, Russian, English
+
+Last deployment/testing date:
+2026-12-06
